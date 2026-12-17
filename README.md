@@ -261,7 +261,7 @@ npm start
 
 ## 👩‍💻 Developer
 
-**Mahek Kadri**
+**nirmal dholu**
 🎓 BCA Student · 💻 Full Stack Developer Learner
 
 🔗 [GitHub Profile](https://github.com/nirmaldholu4) ·
